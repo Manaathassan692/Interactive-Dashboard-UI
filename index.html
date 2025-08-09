@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pro Dashboard</title>
+  <link rel="stylesheet" href="index.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="dashboard">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">📊 ProDash</h2>
+      <ul id="menu">
+        <li data-page="home" class="active">🏠 Home</li>
+        <li data-page="analytics">📈 Analytics</li>
+        <li data-page="reports">📄 Reports</li>
+        <li data-page="settings">⚙️ Settings</li>
+      </ul>
+    </aside>
+
+    <!-- Main -->
+    <div class="main">
+      <!-- Navbar -->
+      <nav class="navbar">
+        <input type="text" placeholder="🔍 Search...">
+        <button id="toggle-theme">🌙</button>
+      </nav>
+
+      <!-- Pages -->
+      <section class="content" id="page-content">
+        <!-- Content will load here -->
+      </section>
+    </div>
+  </div>
+  
+  <script src="index.js"></script>
+</body>
+</html>
